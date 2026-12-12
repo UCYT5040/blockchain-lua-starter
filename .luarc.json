@@ -1,0 +1,26 @@
+{
+	"$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+	"runtime.version": "Lua 5.1",
+	"workspace.library": ["types"],
+	"workspace.checkThirdParty": false,
+	"diagnostics.globals": [
+		"term",
+		"os",
+		"fs",
+		"parallel",
+		"textutils",
+		"peripheral",
+		"rednet",
+		"colors",
+		"colours",
+		"shell",
+		"settings",
+		"http",
+		"bit32",
+		"sleep",
+		"read",
+		"write",
+		"print",
+		"printError"
+	]
+}
